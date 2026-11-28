@@ -3,7 +3,7 @@ import XCTest
 
 final class SPMTestBeautifiedTests: XCTestCase {
   func testFail() {
-    XCTFail()
+    XCTFail("Should display what is wrong correctly")
   }
 
   func testFooWelcome() {
